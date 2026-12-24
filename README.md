@@ -7,6 +7,8 @@ or [Handshake](https://app.joinhandshake.com/profiles/fisherat)
 
 
 ### Education
+M.E. of Metallurgical & Materials Engineering - Colorado School of Mines (2026-Present)
+
 B.A. of Chemistry - Whitman College (2022-2026)
 
 CA Gold Seal Merit Diploma - Leland High School (2018-2022)
