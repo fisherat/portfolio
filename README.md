@@ -1,6 +1,6 @@
 # Creative Solutions in Chemistry
 
-fishera@whitman.edu | +1(408)693-1750
+andrewtfisher@outlook.com | +1(408)693-1750
 
 Find my work and I on [LinkedIn](https://www.linkedin.com/in/fisherat/)
 or [Handshake](https://app.joinhandshake.com/profiles/fisherat)
