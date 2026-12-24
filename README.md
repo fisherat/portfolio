@@ -15,19 +15,19 @@ CA Gold Seal Merit Diploma - Leland High School (2018-2022)
 
 ### Current and Recent Work Experience
 
-**Visiting Research Assistant @ Pacific Northwest National Laboratory - Bioinformatics and Bacterial Metabolomics (May 2026 - Aug 2026)**
+Visiting Research Assistant @ Pacific Northwest National Laboratory - Bioinformatics and Bacterial Metabolomics (May 2026 - Aug 2026)
 
-**Senior Research Assistant @ Whitman College - Computational Inorg. Biochemistry (Sep 2025 - May 2026)**
+Senior Research Assistant @ Whitman College - Computational Inorg. Biochemistry (Sep 2025 - May 2026)
 
   <iframe src="https://fisherat.github.io/portfolio/assets/graphics/fishera-thesis2026-fd-Computational Analysis of Metal-Dependent Structural Variations of Acireductone Dioxygenase Enzymes.pdf" width="100%" height="700px"></iframe>
 
   ![Poster for ACS Spr. '26](https://fisherat.github.io/portfolio/assets/graphics/ACS.jpeg)
 
-**Visiting Research Assistant @ San Diego St. University - Bacterial Metabolomics (Jun 2025 - Aug 2025)**
+Visiting Research Assistant @ San Diego St. University - Bacterial Metabolomics (Jun 2025 - Aug 2025)
 
   ![Poster for DOE](/assets/graphics/DOE.jpeg)
 
-**Undergradate Research Assistant @ Whitman College - Physical Organic Chemistry (Jun 2024 - May 2025)**
+Undergradate Research Assistant @ Whitman College - Physical Organic Chemistry (Jun 2024 - May 2025)
 
   <iframe src="https://fisherat.github.io/portfolio/assets/graphics/FisheraPchemLabFinal.pdf" width="100%" height="600px"></iframe>
 
