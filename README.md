@@ -1,4 +1,4 @@
-# Creative Solutions in Chemistry
+# Creative Solutions in Materials
 
 andrewtfisher@outlook.com | +1(408)693-1750
 
@@ -7,7 +7,7 @@ or [Handshake](https://app.joinhandshake.com/profiles/fisherat)
 
 
 ### Education
-M.E. of Metallurgical & Materials Engineering - Colorado School of Mines (2026-Present)
+M.E. of Metallurgical & Materials Engineering - Colorado School of Mines
 
 B.A. of Chemistry - Whitman College (2022-2026)
 
@@ -67,7 +67,3 @@ CA Gold Seal Merit Diploma - Leland High School (2018-2022)
 **Phi Delta Theta**
 - Served as Philanthropy Chair, raising money for ALS research with the Live Like Lou foundation.
 - Served as Housing Manager, working as a facilities liaison and organizing house cleanup and maintenance.
-
-### Interests
-- Learning something new everyday.
-- Research or industry positions interested in improving the world around us. 
