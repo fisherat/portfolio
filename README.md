@@ -15,8 +15,6 @@ CA Gold Seal Merit Diploma - Leland High School (2018-2022)
 
 ### Current and Recent Work Experience
 
-Visiting Research Assistant @ Pacific Northwest National Laboratory - Bioinformatics and Bacterial Metabolomics (May 2026 - Aug 2026)
-
 Senior Research Assistant @ Whitman College - Computational Inorg. Biochemistry (Sep 2025 - May 2026)
 
   <iframe src="https://fisherat.github.io/portfolio/assets/graphics/fishera-thesis2026-fd-Computational Analysis of Metal-Dependent Structural Variations of Acireductone Dioxygenase Enzymes.pdf" width="100%" height="700px"></iframe>
